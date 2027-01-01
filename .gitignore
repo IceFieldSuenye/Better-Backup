@@ -1,0 +1,23 @@
+# Gradle and local build state
+.gradle/
+build/
+out/
+run/
+
+# Local release staging, test worlds, test backups, logs
+Release/
+work/
+logs/
+*.log
+
+# Never version built mod artifacts
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+desktop.ini
+.DS_Store

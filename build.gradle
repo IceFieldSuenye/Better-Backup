@@ -1,0 +1,42 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.backup'
+version = '0.3.0'
+
+def mcHome = file('D:/Software/Minecraft/.minecraft')
+def versionJson = new groovy.json.JsonSlurper().parse(file("${mcHome}/versions/26.3/26.3.json"))
+def classpathFiles = []
+
+versionJson.libraries.each { library ->
+    def artifact = library.downloads?.artifact
+    if (artifact?.path) {
+        def jar = file("${mcHome}/libraries/${artifact.path}")
+        if (jar.exists()) {
+            classpathFiles << jar
+        }
+    }
+}
+
+classpathFiles << file("${mcHome}/libraries/net/neoforged/minecraft-client-patched/26.3.0.119/minecraft-client-patched-26.3.0.119.jar")
+classpathFiles << file("${mcHome}/libraries/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar")
+
+dependencies {
+    implementation files(classpathFiles)
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+    options.compilerArgs << '-Xlint:deprecation'
+}
+
+tasks.named('jar', Jar) {
+    archiveFileName = 'betterbackup-0.3.0+neoforge-26.3.jar'
+    from('LICENSE')
+}

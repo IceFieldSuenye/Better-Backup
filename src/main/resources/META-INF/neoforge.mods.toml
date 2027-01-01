@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="backup"
+version="0.3.0"
+displayName="BetterBackup"
+authors="IceFieldSuenye"
+description='''为 Minecraft 26.3 单人游戏提供备份管理：命名新建、覆盖最新、加载/恢复、重命名、删除、列表与编辑世界界面备份列表。
+加载与删除前会弹窗确认，加载时可选择先备份当前存档；/backup list 与无参数的 /backup load 会打开带世界图标和重命名按钮的备份列表，/backup load 支持 Tab 补全备份名。'''
+
+[[mixins]]
+config="backup.mixins.json"
+
+[[dependencies.backup]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.3.0.119,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.backup]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="BOTH"

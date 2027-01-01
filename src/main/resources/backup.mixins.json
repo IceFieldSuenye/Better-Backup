@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "com.backup.compat.v26_3.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "EditWorldScreenMixin",
+    "LevelStorageAccessMixin",
+    "ScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
