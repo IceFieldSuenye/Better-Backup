@@ -24,7 +24,6 @@ BetterBackup 是面向 Minecraft 26.3 的 NeoForge 客户端模组，为单人�
 - **列表操作**：可在列表中加载、重命名、删除备份，或打开备份文件夹。加载与删除前均显示确认界面。
 - **加载保护**：加载备份前可选择先备份当前存档；该选项默认不勾选。
 - **界面与提示**：提供英文与简体中文文本；游戏内备份创建成功后，聊天消息中的备份文件名可点击并在系统文件管理器中定位。
-- **模组菜单入口**：模组菜单中的“主页”指向本仓库，“问题”指向本仓库的 Issues 页面。
 
 ## 命令
 
@@ -71,8 +70,6 @@ BetterBackup 是面向 Minecraft 26.3 的 NeoForge 客户端模组，为单人�
 2. 从 [Releases](https://github.com/IceFieldSuenye/Better-Backup/releases) 下载 `betterbackup-0.1.0+neoforge-26.3.jar`。
 3. 将 JAR 放入游戏目录的 `mods` 文件夹并启动客户端。
 
-仓库不包含成品 JAR；不要从源码目录直接寻找可安装的模组文件。
-
 ## 从源码构建
 
 当前仓库没有 Gradle Wrapper，构建环境使用 JDK 25 与 Gradle 9.5.0。构建需要本机安装 Minecraft 26.3 与 NeoForge 26.3.0.119。
@@ -84,14 +81,6 @@ gradle build
 ```
 
 构建产物为 `build/libs/betterbackup-0.1.0+neoforge-26.3.jar`。`build/` 与成品 JAR 均被忽略，不会进入 Git；`.gitignore` 仅保留 Gradle Wrapper 所需 JAR 的例外规则。
-
-## 仓库与发布
-
-本仓库只跟踪源码、资源、构建配置、项目文档与许可证。以下内容不提交到 Git：
-
-- 构建输出与成品 JAR；
-- 本地备份文件、测试世界、测试存档与日志；
-- 开发环境的 Gradle 缓存和 IDE 配置。
 
 提交信息遵循 Conventional Commits，版本标签、Release 正文、资产命名与校验信息同样有明确规范；完整要求见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
