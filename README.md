@@ -1,8 +1,8 @@
 # BetterBackup
 
-BetterBackup 是面向 Minecraft 26.3 的 NeoForge 客户端模组，为单人世界提供原版 ZIP 备份的创建、命名、列表管理、加载、重命名与删除功能。当前版本为 **0.1.0**。
+BetterBackup 是面向 Minecraft 26.3 的 NeoForge 客户端模组，为单人世界提供原版 ZIP 备份的创建、命名、列表管理、加载、重命名与删除功能。
 
-成品 JAR 仅通过 [GitHub Releases](https://github.com/IceFieldSuenye/Better-Backup/releases) 分发，不在Curseforge与Modrinth上发布。问题反馈与功能建议请提交至 [GitHub Issues](https://github.com/IceFieldSuenye/Better-Backup/issues)。
+本 Mod 仅通过 [GitHub Releases](https://github.com/IceFieldSuenye/Better-Backup/releases) 分发，不在 Curseforge 与 Modrinth 上发布。问题反馈与功能建议请提交至 [GitHub Issues](https://github.com/IceFieldSuenye/Better-Backup/issues)。
 
 ## 兼容性
 
@@ -13,8 +13,8 @@ BetterBackup 是面向 Minecraft 26.3 的 NeoForge 客户端模组，为单人�
 | Java | 25 |
 | 运行环境 | 客户端，仅单人世界（集成服务器） |
 
-本项目不提供专用服务器支持。单人世界开放局域网联机时，备份命令会被拒绝；需要先关闭局域网联机。
-注意：本Mod当前仅支持Minecraft 26.3版本。
+本 Mod 不提供专用服务器支持。单人世界开放局域网联机时，备份命令会被拒绝；需要先关闭局域网联机。
+注意：本 Mod 当前仅支持 Minecraft 26.3 版本。
 
 ## 功能
 
@@ -24,8 +24,6 @@ BetterBackup 是面向 Minecraft 26.3 的 NeoForge 客户端模组，为单人�
 - **备份列表**：显示当前世界的备份，包含世界图标、文件名、大小、修改时间和“最新”标记；支持分页。
 - **列表操作**：可在列表中加载、重命名、删除备份，或打开备份文件夹。加载与删除前均显示确认界面。
 - **加载保护**：加载备份前可选择先备份当前存档；该选项默认不勾选。
-- **界面与提示**：提供英文与简体中文文本；游戏内备份创建成功后，聊天消息中的备份文件名可点击并在系统文件管理器中定位。
-
 ## 命令
 
 | 命令 | 行为 |
@@ -75,16 +73,14 @@ BetterBackup 是面向 Minecraft 26.3 的 NeoForge 客户端模组，为单人�
 
 当前仓库没有 Gradle Wrapper，构建环境使用 JDK 25 与 Gradle 9.5.0。构建需要本机安装 Minecraft 26.3 与 NeoForge 26.3.0.119。
 
-`build.gradle` 直接读取 `mcHome` 指向的 Minecraft 目录中的版本清单和依赖 JAR，并额外加入 `minecraft-client-patched-26.3.0.119.jar` 与 `neoforge-26.3.0.119-universal.jar`。`mcHome` 当前是开发机的绝对路径；在其他机器构建前，需要将它改为本机的游戏目录。
+`build.gradle` 直接读取 `mcHome` 指向的 Minecraft 目录中的版本清单和依赖 JAR，并额外加入 `minecraft-client-patched-26.3.0.119.jar` 与 `neoforge-26.3.0.119-universal.jar`。需要将`mcHome`改为本机的游戏目录。
 
 ```text
 gradle build
 ```
 
-构建产物为 `build/libs/betterbackup-0.1.0+neoforge-26.3.jar`。`build/` 与成品 JAR 均被忽略，不会进入 Git；`.gitignore` 仅保留 Gradle Wrapper 所需 JAR 的例外规则。
-
-提交信息遵循 Conventional Commits，版本标签、Release 正文、资产命名与校验信息同样有明确规范；完整要求见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+构建产物为 `build/libs/betterbackup-0.1.0+neoforge-26.3.jar`。
 
 ## 许可
 
-本项目采用 [MIT License](LICENSE)。`src/main/resources/META-INF/neoforge.mods.toml` 中的许可证字段同步声明为 `MIT`，当前 0.1.0 的发布 JAR 根目录也包含 `LICENSE`。
+本项目采用 [MIT License](LICENSE)。
