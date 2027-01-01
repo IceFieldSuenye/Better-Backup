@@ -2,7 +2,7 @@
 
 BetterBackup 是面向 Minecraft 26.3 的 NeoForge 客户端模组，为单人世界提供原版 ZIP 备份的创建、命名、列表管理、加载、重命名与删除功能。当前版本为 **0.1.0**。
 
-成品 JAR 仅通过 [GitHub Releases](https://github.com/IceFieldSuenye/Better-Backup/releases) 分发，不纳入 Git 仓库。问题反馈与功能建议请提交至 [GitHub Issues](https://github.com/IceFieldSuenye/Better-Backup/issues)。
+成品 JAR 仅通过 [GitHub Releases](https://github.com/IceFieldSuenye/Better-Backup/releases) 分发，不在Curseforge与Modrinth上发布。问题反馈与功能建议请提交至 [GitHub Issues](https://github.com/IceFieldSuenye/Better-Backup/issues)。
 
 ## 兼容性
 
