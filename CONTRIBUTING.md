@@ -28,7 +28,7 @@
 feat(client): add backup list rename action
 fix(backup): reject ambiguous case-insensitive lookups
 docs: document repository and release policy
-chore(release): prepare 0.3.0
+chore(release): prepare 0.1.0
 ```
 
 ### 正文与 footer
@@ -60,8 +60,8 @@ Refs: #12
 ### 版本号与标签
 
 - 版本号使用语义化版本 `MAJOR.MINOR.PATCH`；`0.x` 阶段仍应避免在同一版本内改变已公开的行为。
-- Git 标签使用带 `v` 前缀的完整版本号，例如 `v0.3.0`。使用带注释的标签，标签消息为 `BetterBackup 0.3.0`。
-- GitHub Release 标题使用 `BetterBackup 0.3.0`，不带 `v` 前缀。
+- Git 标签使用带 `v` 前缀的完整版本号，例如 `v0.1.0`。使用带注释的标签，标签消息为 `BetterBackup 0.1.0`。
+- GitHub Release 标题使用 `BetterBackup 0.1.0`，不带 `v` 前缀。
 - 发布标签必须指向 `main` 上已完成检查和提交的版本，已发布的标签不得移动或重复使用。需要修正已发布内容时，发布新的补丁版本；仅修正 Release 页面文字时，应在说明中注明。
 - 草稿阶段可以使用 Draft；尚不适合正式使用的版本应明确标记为 Pre-release。
 

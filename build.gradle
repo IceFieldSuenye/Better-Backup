@@ -3,7 +3,7 @@ plugins {
 }
 
 group = 'com.backup'
-version = '0.3.0'
+version = '0.1.0'
 
 def mcHome = file('D:/Software/Minecraft/.minecraft')
 def versionJson = new groovy.json.JsonSlurper().parse(file("${mcHome}/versions/26.3/26.3.json"))
@@ -37,6 +37,6 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 tasks.named('jar', Jar) {
-    archiveFileName = 'betterbackup-0.3.0+neoforge-26.3.jar'
+    archiveFileName = 'betterbackup-0.1.0+neoforge-26.3.jar'
     from('LICENSE')
 }
